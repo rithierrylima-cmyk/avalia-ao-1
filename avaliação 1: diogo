@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Temperaturas da Semana</title>
+</head>
+<body>
+<h3>Temperaturas da Semana</h3>
+<table border="1">
+<tr><th>Dia</th><th>Temperatura (°C)</th></tr>
+<tr><td>Segunda</td><td>25</td></tr>
+<tr><td>Terça</td><td>28</td></tr>
+<tr><td>Quarta</td><td>27</td></tr>
+<tr><td>Quinta</td><td>26</td></tr>
+<tr><td>Sexta</td><td>29</td></tr>
+<tr><td>Sábado</td><td>30</td></tr>
+<tr><td>Domingo</td><td>24</td></tr>
+</table>
+</body>
+</html>
